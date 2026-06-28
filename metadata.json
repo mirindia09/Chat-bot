@@ -1,0 +1,6 @@
+{
+  "name": "Bangla AI Customer Chatbot",
+  "description": "An AI-powered customer service assistant for Bangla e-commerce, featuring an interactive chatbot and an admin ticket management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
